@@ -1,0 +1,70 @@
+body {
+    background-color: #142a35;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.custom-card {
+    width: 50%;
+    background-color: #475664;
+    border-radius: 10px;
+    padding: 40px 20px;
+}
+
+
+h1 {
+    color: rgb(51, 216, 242);
+    font-weight: 500;
+    font-size: 40px;
+}
+
+.form-control {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgb(21, 124, 140);
+    margin-bottom: 20px;
+}
+
+::placeholder {
+    color: #f6f6f6;
+}
+
+
+button {
+    border: solid 1px rgb(31, 212, 240);
+    background-color: transparent;
+    color: rgb(23, 162, 184);
+    width: 90%;
+    transition: all 0.5s;
+}
+
+button:hover {
+    border: solid 1px transparent;
+    background-color: rgb(23, 162, 184);
+    color: white;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+.form-control {
+    background-color: transparent !important;
+    color: white !important;
+    border:3px solid rgb(23, 162, 184);
+  }
+  
+  .form-control::placeholder {
+    color: #ccc !important;
+  }
+ 
+  label:empty {
+    display: none;
+  }
+  
+
